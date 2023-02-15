@@ -5,7 +5,7 @@ Hier vind je de links naar de volgende producten:
 * [Functioneel Ontwerp van de game](https://github.com/MEvan774/ProefExamen/wiki/Functioneel-Ontwerp)
 * [Technisch ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Technisch-Ontwerp)
 * [Code Conventions voor het project](https://github.com/MEvan774/ProefExamen/wiki/Code-Conventions)
-* [Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
+* [Pipeline van het project](https://github.com/MEvan774/ProefExamen/wiki/Pipeline)
 * [Gitflow van het project](https://github.com/MEvan774/ProefExamen/wiki/Gitflow)
 * [Notulen](https://github.com/MEvan774/ProefExamen/wiki/Notulen)
 * [Agile planning](https://github.com/MEvan774/ProefExamen/wiki/Agile-Planning)
