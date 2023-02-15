@@ -1,6 +1,6 @@
 # Welcome to the ProefExamen wiki!
 
-Hier vind je de links naar de volgende producten:
+Hier vind je de links naar de volgende pagina's:
 
 * [Functioneel Ontwerp van de game](https://github.com/MEvan774/ProefExamen/wiki/Functioneel-Ontwerp)
 * [Technisch ontwerp van de game](https://github.com/MEvan774/ProefExamen/wiki/Technisch-Ontwerp)
