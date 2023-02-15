@@ -7,5 +7,5 @@ Hier vind je de links naar de volgende producten:
 * [Code Conventions voor het project](https://github.com/MEvan774/ProefExamen/wiki/Code-Conventions)
 * [Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
 * [Gitflow van het project](https://github.com/MEvan774/ProefExamen/wiki/Gitflow)
-* [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
+* [Notulen](https://github.com/MEvan774/ProefExamen/wiki/Notulen)
 * [Agile planning](https://github.com/MEvan774/ProefExamen/wiki/Agile-Planning)
