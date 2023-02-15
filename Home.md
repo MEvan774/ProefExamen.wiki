@@ -8,4 +8,4 @@ Hier vind je de links naar de volgende producten:
 * [Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
 * [Gitflow van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Gitflow)
 * [Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
-* [Agile planning](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Agile-Planning)
+* [Agile planning](https://github.com/MEvan774/ProefExamen/wiki/Agile-Planning)
