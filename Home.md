@@ -1,4 +1,4 @@
-# Welcome to the ProefExamen wiki!
+# Welcome to the Proef Examen wiki!
 
 Hier vind je de links naar de volgende pagina's:
 
