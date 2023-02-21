@@ -2,6 +2,8 @@
 
 In je functional design beschrijf je hoe jullie product functioneel gaat werken. Naast beschrijvende teksten maak je bijvoorbeeld ook Activity Diagram(s), 1 page designs en eventueel sheets waarin duidelijk wordt hoe dingen moeten functioneren. Zorg dat je alles zodanig omschrijft dat iedereen die het lees kan begrijpen hoe de game werkt.
 
+
+
 Ons concept nu: Bas de Boswachtbeer heeft trek en zin in soep. Tijdens de route krijg je als speler een notificatie op je telefoon, bijvoorbeeld dat er een ree in de buurt is. Met AR kan je de ree zoeken en erop klikken. Zodra je op de ree klikt, komt er een mini game op je scherm. Als je deze hebt afgerond kan je weer verder langs de route.  Nadat je de minigame hebt afgerond krijg je een ingredient voor de soep. Aan het einde van de route kan je alle ingredienten samenvoegen tot een soep (er komt dan een animatie in je scherm). Deze soep eet bas de boswachtbeer op.
 
 
