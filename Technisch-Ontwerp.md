@@ -1,3 +1,19 @@
 # Technisch Ontwerp
 
 Je technisch design bestaat uit beschrijvende teksten en ondersteunende images, schetsen of (UML)diagrammen waarmee je de verschillende technische oplossingen uitlegt. Denk aan hoe je bijvoorbeeld zorgt dat je online multiplayer kunt spelen. Of welke wiskundige oplossing of algoritmes je gaat gebruiken voor complexe mechanics. Denk ook aan een releaseplan voor de klant (Hoe moet de klant straks de game uitrollen?)
+
+## Level System 
+
+Als developers willen we een systeem waarmee we makkelijk levels kunnen aanmaken en switchen tussen levels. Dit zodat we snel nieuwe levels kunnen toevoegen en testen van specifieke levels via bijvoorbeeld een hand-menu.
+
+Het systeem werkt via een Main/Master scene waar alle required logica in zit. Elk level wordt addative geladen, in een level scene zitten scripts die overerven van de CompletableBehaviour, een completable behaviour heeft een Complete functie. Wanneer alle Completable's af zijn wordt automatisch het volgende level geladen.
+
+Voor het makkelijke is er een SimpleCompletable.cs script, dit is de meest basic versie van een completable en kan wordt uitgevoerd via een reference of event action. Er is ook een MultiCompletable script dat hetzelfde werkt als de SimpleCompletable... echter moet deze meerdere keren gecomplete worden voordat hij "echt" klaar is.
+
+SimpleCompletable cs
+
+SimpleCompletable cs
+
+Voeg een nieuw level toe door een nieuw scene te maken met puur de required objects. Let op hier mag geen Camera in zitten!. wanneer je de scene hebt gemaakt voeg hem toe aan de buildscene's en zet zijn ID in de LevelManager.cs script dat te vinden is in de Main/Master scene.
+
+LevelManager cs
