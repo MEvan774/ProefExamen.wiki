@@ -10,10 +10,10 @@ Het systeem werkt via een Main/Master scene waar alle required logica in zit. El
 
 Voor het makkelijke is er een SimpleCompletable.cs script, dit is de meest basic versie van een completable en kan wordt uitgevoerd via een reference of event action. Er is ook een MultiCompletable script dat hetzelfde werkt als de SimpleCompletable... echter moet deze meerdere keren gecomplete worden voordat hij "echt" klaar is.
 
-SimpleCompletable cs
+![image](https://user-images.githubusercontent.com/43118035/220626591-9640755b-3a52-4e02-a480-430ad19888b7.png)
 
-SimpleCompletable cs
+![image](https://user-images.githubusercontent.com/43118035/220626625-f7563977-9e74-4c85-9798-4bdc97d1640a.png)
 
 Voeg een nieuw level toe door een nieuw scene te maken met puur de required objects. Let op hier mag geen Camera in zitten!. wanneer je de scene hebt gemaakt voeg hem toe aan de buildscene's en zet zijn ID in de LevelManager.cs script dat te vinden is in de Main/Master scene.
 
-LevelManager cs
+![image](https://user-images.githubusercontent.com/43118035/220626725-bdcd91a6-9460-4e17-9830-12f265c9824e.png)
