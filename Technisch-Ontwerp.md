@@ -4,11 +4,11 @@ Je technisch design bestaat uit beschrijvende teksten en ondersteunende images, 
 
 ## Level System 
 
-Als developers willen we een systeem waarmee we makkelijk levels kunnen aanmaken en switchen tussen levels. Dit zodat we snel nieuwe levels kunnen toevoegen en testen van specifieke levels via bijvoorbeeld een hand-menu.
+Als developers willen we een systeem waarmee we makkelijk levels / minigames kunnen aanmaken en switchen tussen minigames. Dit zodat we snel nieuwe minigames kunnen toevoegen en testen van specifieke minigames via bijvoorbeeld een hand-menu.
 
-Het systeem werkt via een Main/Master scene waar alle required logica in zit. Elk level wordt addative geladen, in een level scene zitten scripts die overerven van de CompletableBehaviour, een completable behaviour heeft een Complete functie. Wanneer alle Completable's af zijn wordt automatisch het volgende level geladen.
+Het systeem werkt via een MainScene waar alle required logica in zit. Elk level wordt addative geladen, in een minigame scene zitten scripts die overerven van de CompletableBehaviour, een completable behaviour heeft een Complete functie. Wanneer alle Completables af zijn wordt automatisch de volgende minigame geladen.
 
-Voor het makkelijke is er een SimpleCompletable.cs script, dit is de meest basic versie van een completable en kan wordt uitgevoerd via een reference of event action. Er is ook een MultiCompletable script dat hetzelfde werkt als de SimpleCompletable... echter moet deze meerdere keren gecomplete worden voordat hij "echt" klaar is.
+Voor het makkelijke is er een SimpleCompletable.cs script, dit is de meest basic versie van een completable en kan wordt uitgevoerd via een reference of event action. Er is ook een MultiCompletable script dat hetzelfde werkt als de SimpleCompletable... echter moet deze meerdere keren gecomplete worden voordat hij klaar is.
 
 ![image](https://user-images.githubusercontent.com/43118035/220626591-9640755b-3a52-4e02-a480-430ad19888b7.png)
 
