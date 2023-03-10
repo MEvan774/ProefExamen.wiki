@@ -1,6 +1,7 @@
 # Gitflow
 
-**Hoe werken jullie met git? **
+**Hoe werken jullie met git?**
+
 
 Wij maken een branch aan voor de feature waar je aan werkt. De feature wordt dan gemerged als het functioneel is. De branch die gemerged is wordt dan verwijdert.
 
