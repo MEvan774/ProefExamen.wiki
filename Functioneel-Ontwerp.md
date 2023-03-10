@@ -17,3 +17,5 @@ Minigame ideeen:
 Vast gesteld:
 Bas de boswachtbeer wordt de mascotte.
 Aan het einde kan het kind ook een sticker krijgen van bas de boswachtbeer. 
+
+[Game Design Document](https://docs.google.com/document/d/1UF6lUmsBpcYwKJbqwP6O9RbYv70pfAcr4NR4TD6NO64/edit?usp=sharing)
