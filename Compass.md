@@ -1,5 +1,3 @@
-# Technisch Ontwerp
-
 # Compass
 We wilden een kompas hebben zodat kinderen samen met hun ouders de route kunnen volgen. 
 
