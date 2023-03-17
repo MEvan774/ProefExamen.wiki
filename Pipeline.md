@@ -1,5 +1,4 @@
-# Pipeline document
-# Hike & Play studios
+# Pipeline document Hike & Play studios
 
 ## Pre-Production
 We bespreken concepten die we hebben bedacht en kiezen hier één concept uit (of voegen meerdere cocnepten samen tot één concept). 
