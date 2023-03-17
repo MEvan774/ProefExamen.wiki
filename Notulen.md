@@ -1,9 +1,3 @@
 # Notulen
 
-Zet hier de notulen van alle:
-
-* Sprint planningen
-* Sprint refinements
-* Daily scrums
-* Sprint Reviews
-* Sprint Retrospectives
+[Notulen_Standup.docx](https://github.com/MEvan774/ProefExamen/files/11000692/Notulen_Standup.docx)
